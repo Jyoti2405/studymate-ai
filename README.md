@@ -30,4 +30,4 @@ College and university students.
 Coming soon.
 
 ## Current Status
-Week 1 - Initial repository setup in progressk
+Week 1 - Initial repository setup completed
